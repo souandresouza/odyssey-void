@@ -81,7 +81,7 @@
                 "actions": [
                     {
                         "label": "󰑓   Reiniciar",
-                        "command": "systemctl reboot"
+                        "command": "loginctl reboot"
                     },
                     {
                         "label": "   Bloquear",
@@ -89,7 +89,7 @@
                     },
                     {
                         "label": "󰤆   Desligar",
-                        "command": "systemctl poweroff"
+                        "command": "loginctl poweroff"
                     }
                 ]
             },

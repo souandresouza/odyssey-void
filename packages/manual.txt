@@ -1,6 +1,7 @@
 aha
 android-udev-rules
 apparmor
+awww
 base-system
 blueman
 bluetui
@@ -140,6 +141,7 @@ sudo
 swappy
 swaybg
 swayidle
+swaylock
 SwayNotificationCenter
 telegram-desktop
 tesseract-ocr-all
@@ -161,10 +163,6 @@ vulkan-loader-32bit
 Vulkan-Tools
 Waybar
 wayland-devel
-wine
-wine-32bit
-wine-mono
-winetricks
 wiremix
 wireplumber
 wireplumber-devel

@@ -1,0 +1,5 @@
+timeout 300 __HOME__/.config/scripts/lock.sh
+before-sleep __HOME__/.config/scripts/lock.sh
+lock __HOME__/.config/scripts/lock.sh
+unlock __HOME__/.config/scripts/unlock.sh
+after-resume __HOME__/.config/scripts/unlock.sh

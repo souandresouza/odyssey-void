@@ -37,6 +37,8 @@
 .config/qt6ct/qt6ct.conf
 .config/rofi
 .config/scripts
+.config/swayidle/config
+.config/swaylock/config
 .config/swaync/config.json
 .config/Thunar/accels.scm
 .config/Thunar/uca.xml

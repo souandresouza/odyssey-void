@@ -9,6 +9,12 @@
 
 CFG="${SWAYIDLE_CONFIG:-$HOME/.config/swayidle/config}"
 
+STATE_FILE="$HOME/.local/state/cadrocspace/state/idle_inhibit"
+if [[ -f "$STATE_FILE" ]] && [[ "$(cat "$STATE_FILE")" == "1" ]]; then
+    echo "idle_start: inibicao persistida; swayidle nao iniciado" >&2
+    exit 0
+fi
+
 # sem config, nao ha o que iniciar
 if [[ ! -f "$CFG" ]]; then
     echo "idle_start: config do swayidle nao encontrado: $CFG" >&2
