@@ -54,3 +54,7 @@ O script de atualização usa `manifest.txt`, substitui o HOME actual por `__HOM
 ## Segurança
 
 `scripts/check-secrets.sh` procura padrões de token/chave antes de cada push. `gh/hosts.yml`, `mozilla/`, `pulse/cookie`, `dconf/user`, `qBittorrent/` e arquivos de estado estão fora do manifest e também protegidos por `.gitignore`.
+
+## Referências
+
+- [Odyssey Linux](https://odysseylinux.org)
