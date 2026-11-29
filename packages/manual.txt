@@ -44,10 +44,15 @@ gpu-screen-recorder
 grim
 grub
 grub-x86_64-efi
+gst-libav
 gtk-engine-murrine
 gtk-layer-shell-devel
 gtkmm-devel
 gvfs
+gvfs-afc
+gvfs-gphoto2
+gvfs-mtp
+gvfs-smb
 imv
 intel-video-accel
 jq
@@ -89,6 +94,7 @@ NetworkManager
 network-manager-applet
 nftables
 ninja
+ntfs-3g
 numlockx
 odyssey-base-config
 odyssey-controlcenter
@@ -105,12 +111,14 @@ os-prober
 pamixer
 parted
 pavucontrol
+pigz
 pipewire-devel
 pkg-config
 plan9port
 playerctl-devel
 polkit
 polkit-kde-agent
+poppler-utils
 power-profiles-daemon
 protonplus
 pulseaudio-devel
@@ -125,6 +133,7 @@ qbittorrent
 qrencode
 qt5-wayland
 qt6ct
+rclone
 rsync
 satty
 scdoc
@@ -163,6 +172,10 @@ vulkan-loader-32bit
 Vulkan-Tools
 Waybar
 wayland-devel
+wine
+wine-32bit
+wine-mono
+winetricks
 wiremix
 wireplumber
 wireplumber-devel

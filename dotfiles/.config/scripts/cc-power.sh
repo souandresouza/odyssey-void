@@ -13,7 +13,7 @@ choice=$(
 
 case "$choice" in
   "Logout")
-    mmsg dispatch quit || loginctl terminate-session "${XDG_SESSION_ID:-}"
+    labwc --exit
     ;;
   "Shutdown")
     sudo poweroff

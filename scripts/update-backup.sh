@@ -19,8 +19,13 @@ while IFS= read -r rel || [[ -n "$rel" ]]; do
     printf 'ausente: %s\n' "$rel" >&2
     continue
   fi
-  mkdir -p "$(dirname -- "$dest")"
-  cp -a -- "$src" "$dest"
+  if [[ -d "$src" ]]; then
+    mkdir -p -- "$dest"
+    cp -a -- "$src/." "$dest/"
+  else
+    mkdir -p "$(dirname -- "$dest")"
+    cp -a -- "$src" "$dest"
+  fi
   printf 'copiado: %s\n' "$rel"
 done < "$manifest"
 

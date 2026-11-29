@@ -1,7 +1,10 @@
 [Added Associations]
 video/x-matroska=vlc.desktop;
 application/x-shellscript=dev.zed.Zed.desktop;
-image/png=imv-dir.desktop;
+image/png=gimp.desktop;imv-dir.desktop;
+video/mp4=vlc.desktop;
+application/schema+json=dev.zed.Zed.desktop;
+application/vnd.microsoft.portable-executable=wine.desktop;
 
 [Default Applications]
 image/png=imv-dir.desktop

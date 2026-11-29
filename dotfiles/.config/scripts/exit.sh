@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Menu de saída/bloqueio no mangowm.
+# Menu de saída/bloqueio. Funciona em mangowm (e em Sway, como fallback).
 
 set -euo pipefail
 
@@ -7,7 +7,7 @@ lock_cmd="$HOME/.config/scripts/lock.sh"
 
 # Opções do fuzzel (versão >= 1.11)
 conf=(--dmenu --match-mode=exact "--launch-prefix=<not set>")
-options=("🔒\tBloquear\n" "⏸\tSuspender\n" "⏏\tSair\n" "🔄\tReiniciar\n" "⏻\tDesligar")
+options=("🔒\tBloquear\n" "🔄\tReiniciar\n" "⏻\tDesligar")
 
 sel_option=$(echo -e "${options[@]}" | fuzzel "${conf[@]}" --lines=5 --prompt "Seleciona uma opção:  ")
 
@@ -22,22 +22,11 @@ if [[ -n ${sel_option:-} ]]; then
             "Bloquear")
                 "$lock_cmd"
                 ;;
-            "Suspender")
-                systemctl suspend
-                ;;
-            "Sair")
-                # Encerra o compositor atual de forma limpa.
-                if command -v mmsg >/dev/null 2>&1 && pgrep -x mango >/dev/null 2>&1; then
-                    mmsg dispatch quit
-                else
-                    loginctl terminate-session "${XDG_SESSION_ID:-}"
-                fi
-                ;;
             "Reiniciar")
-                systemctl reboot
+                loginctl reboot
                 ;;
             "Desligar")
-                systemctl poweroff
+                loginctl poweroff
                 ;;
         esac
     fi

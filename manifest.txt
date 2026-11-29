@@ -7,7 +7,7 @@
 .config/cava/shaders
 .config/cava/themes
 .config/fastfetch/config.jsonc
-.config/fastfetch/odyssey.txt
+.config/fastfetch/ascii.txt
 .config/fuzzel/fuzzel.ini
 .config/fuzzel/colors-fuzzel.ini
 .config/gtk-3.0/settings.ini

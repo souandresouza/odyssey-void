@@ -14,20 +14,35 @@ mkdir -p "$CONFIG_DIR"
 cat > "$CONFIG_FILE" << 'EOF'
 {
     "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "display": {
+        "separator": "  "
+    },
     "logo": {
-        "source": "~/.config/fastfetch/odyssey.txt",
         "type": "file",
-        "width": 20,
-        "height": 13,
-        "color": { "1": "red" },
-        "padding": { "right": 2 }
+        "source": "~/.config/fastfetch/ascii.txt",
+        "padding": {
+            "top": 0,
+            "left": 1,
+            "right": 2
+        }
     },
     "modules": [
-        "title", "separator", "os", "host", "kernel",
-        "uptime", "packages", "shell", "de", "wm",
-        "cpu", "memory", "colors"
+        "title",
+        "separator",
+        "os",
+        "kernel",
+        "uptime",
+        "shell",
+        "wm",
+        "terminal",
+        "cpu",
+        "memory",
+        "disk",
+        "packages",
+        "break",
+        "colors"
     ]
 }
 EOF
 
-echo "fastfetch: configuração do Odyssey atualizada em $CONFIG_FILE"
+echo "fastfetch: configuração neutra atualizada em $CONFIG_FILE"
