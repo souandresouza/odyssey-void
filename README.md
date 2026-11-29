@@ -5,7 +5,7 @@ Backup portátil (dotfiles) da configuração do desktop Odyssey, sem credenciai
 ## O que contém
 
 - Shell: `.bashrc`, `.bash_profile`, `.inputrc`
-- Desktop: mango, waybar, swaync, rofi, fuzzel, kitty, cava, fastfetch, mako, qt6ct, GTK, XFCE/Thunar, Zed, mpv-related scripts
+- Desktop: mango, waybar, swaync, fuzzel, kitty, cava, fastfetch, mako, qt6ct, GTK, XFCE/Thunar, Zed, mpv-related scripts
 - `~/.config/scripts` (scripts e paletas de cores)
 - `~/.config/opencode/opencode.jsonc` (sem token, sem `node_modules`)
 - `packages/manual.txt` (pacotes XBPS marcados como manuais, sem versões — apenas referência)
@@ -38,7 +38,7 @@ Opções:
 
 Por padrão, antes de sobrescrever qualquer arquivo, o instalador salva a versão anterior em `~/.odyssey-void-backup/<timestamp>/`. Arquivos executáveis mantêm a permissão original.
 
-Dependências dos apps (mango, waybar, kitty, rofi, fuzzel, swaync, cava etc.) não são instaladas automaticamente — o script apenas copia as configurações. `packages/manual.txt` é uma referência para reconstruir o ambiente; inclui itens específicos desta máquina (bootloader, firmware, drivers de GPU) e deve ser revisado antes de usar em outro hardware.
+Dependências dos apps (mango, waybar, kitty, fuzzel, swaync, cava etc.) não são instaladas automaticamente — o script apenas copia as configurações. `packages/manual.txt` é uma referência para reconstruir o ambiente; inclui itens específicos desta máquina (bootloader, firmware, drivers de GPU) e deve ser revisado antes de usar em outro hardware.
 
 ## Atualizar o backup
 
