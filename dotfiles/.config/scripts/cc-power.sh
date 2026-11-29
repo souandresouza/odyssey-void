@@ -6,7 +6,7 @@ choice=$(
     "Shutdown" \
     "Reboot" \
     "Suspend" \
-  | rofi -dmenu -theme ~/.config/rofi/odyssey.rasi -p "Power"
+  | fuzzel --dmenu --prompt " Power: "
 )
 
 [ -z "$choice" ] && exit 0

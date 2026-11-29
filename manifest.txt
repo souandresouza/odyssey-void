@@ -35,7 +35,6 @@
 .config/opencode/.gitignore
 .config/pavucontrol.ini
 .config/qt6ct/qt6ct.conf
-.config/rofi
 .config/scripts
 .config/swayidle/config
 .config/swaylock/config

@@ -8,7 +8,7 @@ choice=$(
     "󰤆  Power Options" \
     "󰈸  System Monitor" \
     "󰋗  System Info" \
-  | rofi -dmenu -theme ~/.config/rofi/control-center-odyssey.rasi -p "Odyssey"
+  | fuzzel --dmenu --prompt " Odyssey: "
 )
 
 [ -z "$choice" ] && exit 0

@@ -1,7 +1,7 @@
 #!/bin/sh
-# Odyssey power menu — rofi
+# Odyssey power menu — fuzzel
 CHOICE=$(printf "Logout\nReboot\nSuspend\nShutdown" | \
-    rofi -dmenu -p "power" -theme ~/.config/rofi/power-odyssey.rasi)
+    fuzzel --dmenu --prompt " Power: ")
 
 case "$CHOICE" in
     Logout)   labwc --exit ;;
